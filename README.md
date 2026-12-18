@@ -1,16 +1,16 @@
-## Hi there 👋
+### Roman Hrokholskyi
+Solutions Architect in Dubai. I build on-prem LLM agents on MCP tools,
+and the evals that show whether they work.
 
-<!--
-**hrokholskyi/hrokholskyi** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Systems I built** (private code, walkthroughs on [kessei.systems](https://kessei.systems))
+- **Control Tower** - agents plan, build and review code; I approve the plan and merge
+- **Omni.Dialog** - conversation intelligence for a travel agency, live since September 2026
+- **AI Travel Concierge** - builds trips from booking mail and watches flights
 
-Here are some ideas to get you started:
+**Public code**
+- [TrustGap](https://github.com/hrokholskyi/sentinel_cis_hackaton) - circuit breaker for payment APIs
+- [Ghost Login Defender](https://github.com/hrokholskyi/ghost_defender_cis_hackathon) - stops account takeover in a simulated bank
+- [Gitbacker](https://github.com/gitbckr/gitbacker) - self-hosted git backups
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+[CV](https://kessei.systems/roman/) · [LinkedIn](https://www.linkedin.com/in/hrokholskyi/)
+
